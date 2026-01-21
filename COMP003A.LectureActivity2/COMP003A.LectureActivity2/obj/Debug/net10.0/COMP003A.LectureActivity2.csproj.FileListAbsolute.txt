@@ -1,0 +1,15 @@
+C:\Users\josha\source\repos\Assignment 2\COMP003A.LectureActivity2\COMP003A.LectureActivity2\bin\Debug\net10.0\COMP003A.LectureActivity2.exe
+C:\Users\josha\source\repos\Assignment 2\COMP003A.LectureActivity2\COMP003A.LectureActivity2\bin\Debug\net10.0\COMP003A.LectureActivity2.deps.json
+C:\Users\josha\source\repos\Assignment 2\COMP003A.LectureActivity2\COMP003A.LectureActivity2\bin\Debug\net10.0\COMP003A.LectureActivity2.runtimeconfig.json
+C:\Users\josha\source\repos\Assignment 2\COMP003A.LectureActivity2\COMP003A.LectureActivity2\bin\Debug\net10.0\COMP003A.LectureActivity2.dll
+C:\Users\josha\source\repos\Assignment 2\COMP003A.LectureActivity2\COMP003A.LectureActivity2\bin\Debug\net10.0\COMP003A.LectureActivity2.pdb
+C:\Users\josha\source\repos\Assignment 2\COMP003A.LectureActivity2\COMP003A.LectureActivity2\obj\Debug\net10.0\COMP003A.LectureActivity2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josha\source\repos\Assignment 2\COMP003A.LectureActivity2\COMP003A.LectureActivity2\obj\Debug\net10.0\COMP003A.LectureActivity2.AssemblyInfoInputs.cache
+C:\Users\josha\source\repos\Assignment 2\COMP003A.LectureActivity2\COMP003A.LectureActivity2\obj\Debug\net10.0\COMP003A.LectureActivity2.AssemblyInfo.cs
+C:\Users\josha\source\repos\Assignment 2\COMP003A.LectureActivity2\COMP003A.LectureActivity2\obj\Debug\net10.0\COMP003A.LectureActivity2.csproj.CoreCompileInputs.cache
+C:\Users\josha\source\repos\Assignment 2\COMP003A.LectureActivity2\COMP003A.LectureActivity2\obj\Debug\net10.0\COMP003A.LectureActivity2.sourcelink.json
+C:\Users\josha\source\repos\Assignment 2\COMP003A.LectureActivity2\COMP003A.LectureActivity2\obj\Debug\net10.0\COMP003A.LectureActivity2.dll
+C:\Users\josha\source\repos\Assignment 2\COMP003A.LectureActivity2\COMP003A.LectureActivity2\obj\Debug\net10.0\refint\COMP003A.LectureActivity2.dll
+C:\Users\josha\source\repos\Assignment 2\COMP003A.LectureActivity2\COMP003A.LectureActivity2\obj\Debug\net10.0\COMP003A.LectureActivity2.pdb
+C:\Users\josha\source\repos\Assignment 2\COMP003A.LectureActivity2\COMP003A.LectureActivity2\obj\Debug\net10.0\COMP003A.LectureActivity2.genruntimeconfig.cache
+C:\Users\josha\source\repos\Assignment 2\COMP003A.LectureActivity2\COMP003A.LectureActivity2\obj\Debug\net10.0\ref\COMP003A.LectureActivity2.dll
